@@ -1,0 +1,566 @@
+{
+  "dataset": {
+    "raw_rows": 600000,
+    "raw_cols": 20,
+    "duplicates_removed": 7200,
+    "clean_rows": 592800,
+    "unique_customers": 592800,
+    "known_churn_rows": 582576,
+    "unknown_churn_rows": 10224,
+    "churned_count": 98561,
+    "retained_count": 484015,
+    "overall_churn_rate_pct": 16.92,
+    "valid_next_month_data_rows": 581330
+  },
+  "splits": {
+    "train_total": 379105,
+    "val_total": 106721,
+    "test_total": 106974,
+    "train_cls": 372602,
+    "val_cls": 104830,
+    "test_cls": 105144,
+    "train_reg": 371727,
+    "val_reg": 104706,
+    "test_reg": 104897
+  },
+  "eda": {
+    "by_plan": [
+      {
+        "category": "Basic",
+        "no_churn": 135600,
+        "churn": 27440,
+        "total": 163040,
+        "churn_rate_pct": 16.83
+      },
+      {
+        "category": "Premium",
+        "no_churn": 121294,
+        "churn": 24889,
+        "total": 146183,
+        "churn_rate_pct": 17.03
+      },
+      {
+        "category": "Standard",
+        "no_churn": 163896,
+        "churn": 33343,
+        "total": 197239,
+        "churn_rate_pct": 16.9
+      },
+      {
+        "category": "Unlimited",
+        "no_churn": 63225,
+        "churn": 12889,
+        "total": 76114,
+        "churn_rate_pct": 16.93
+      }
+    ],
+    "by_contract": [
+      {
+        "category": "Annual",
+        "no_churn": 152483,
+        "churn": 22897,
+        "total": 175380,
+        "churn_rate_pct": 13.06
+      },
+      {
+        "category": "Month-to-month",
+        "no_churn": 180110,
+        "churn": 46747,
+        "total": 226857,
+        "churn_rate_pct": 20.61
+      },
+      {
+        "category": "Prepaid",
+        "no_churn": 110570,
+        "churn": 23301,
+        "total": 133871,
+        "churn_rate_pct": 17.41
+      },
+      {
+        "category": "Two-year",
+        "no_churn": 40852,
+        "churn": 5616,
+        "total": 46468,
+        "churn_rate_pct": 12.09
+      }
+    ],
+    "by_region": [
+      {
+        "category": "Central",
+        "no_churn": 77233,
+        "churn": 15661,
+        "total": 92894,
+        "churn_rate_pct": 16.86
+      },
+      {
+        "category": "East",
+        "no_churn": 75896,
+        "churn": 16768,
+        "total": 92664,
+        "churn_rate_pct": 18.1
+      },
+      {
+        "category": "North",
+        "no_churn": 117489,
+        "churn": 22969,
+        "total": 140458,
+        "churn_rate_pct": 16.35
+      },
+      {
+        "category": "South",
+        "no_churn": 120333,
+        "churn": 25587,
+        "total": 145920,
+        "churn_rate_pct": 17.53
+      },
+      {
+        "category": "West",
+        "no_churn": 93064,
+        "churn": 17576,
+        "total": 110640,
+        "churn_rate_pct": 15.89
+      }
+    ],
+    "by_channel": [
+      {
+        "category": "Call Center",
+        "no_churn": 72711,
+        "churn": 14925,
+        "total": 87636,
+        "churn_rate_pct": 17.03
+      },
+      {
+        "category": "Mobile App",
+        "no_churn": 203100,
+        "churn": 41269,
+        "total": 244369,
+        "churn_rate_pct": 16.89
+      },
+      {
+        "category": "Retail Store",
+        "no_churn": 92399,
+        "churn": 18697,
+        "total": 111096,
+        "churn_rate_pct": 16.83
+      },
+      {
+        "category": "Web Portal",
+        "no_churn": 115805,
+        "churn": 23670,
+        "total": 139475,
+        "churn_rate_pct": 16.97
+      }
+    ],
+    "by_tenure_group": [
+      {
+        "category": "0-12",
+        "no_churn": 48343,
+        "churn": 9831,
+        "total": 58174,
+        "churn_rate_pct": 16.9
+      },
+      {
+        "category": "13-24",
+        "no_churn": 48857,
+        "churn": 9762,
+        "total": 58619,
+        "churn_rate_pct": 16.65
+      },
+      {
+        "category": "25-48",
+        "no_churn": 96762,
+        "churn": 19951,
+        "total": 116713,
+        "churn_rate_pct": 17.09
+      },
+      {
+        "category": "49-72",
+        "no_churn": 96736,
+        "churn": 19573,
+        "total": 116309,
+        "churn_rate_pct": 16.83
+      },
+      {
+        "category": "73-120",
+        "no_churn": 193317,
+        "churn": 39444,
+        "total": 232761,
+        "churn_rate_pct": 16.95
+      }
+    ],
+    "by_fee_group": [
+      {
+        "category": "0-300",
+        "no_churn": 133700,
+        "churn": 27004,
+        "total": 160704,
+        "churn_rate_pct": 16.8
+      },
+      {
+        "category": "301-600",
+        "no_churn": 164382,
+        "churn": 33499,
+        "total": 197881,
+        "churn_rate_pct": 16.93
+      },
+      {
+        "category": "601-900",
+        "no_churn": 101912,
+        "churn": 19793,
+        "total": 121705,
+        "churn_rate_pct": 16.26
+      },
+      {
+        "category": "901-1200",
+        "no_churn": 52526,
+        "churn": 10738,
+        "total": 63264,
+        "churn_rate_pct": 16.97
+      },
+      {
+        "category": "1200+",
+        "no_churn": 29231,
+        "churn": 7066,
+        "total": 36297,
+        "churn_rate_pct": 19.47
+      }
+    ],
+    "by_satisfaction": [
+      {
+        "satisfaction_score": 1,
+        "customers": 2166,
+        "churned": 1686,
+        "churn_rate_pct": 77.84,
+        "avg_dropped_call_pct": 8.39,
+        "avg_support_contacts": 3.35
+      },
+      {
+        "satisfaction_score": 2,
+        "customers": 23890,
+        "churned": 12308,
+        "churn_rate_pct": 51.52,
+        "avg_dropped_call_pct": 5.77,
+        "avg_support_contacts": 2.29
+      },
+      {
+        "satisfaction_score": 3,
+        "customers": 130347,
+        "churned": 35665,
+        "churn_rate_pct": 27.36,
+        "avg_dropped_call_pct": 4.02,
+        "avg_support_contacts": 1.51
+      },
+      {
+        "satisfaction_score": 4,
+        "customers": 238319,
+        "churned": 30567,
+        "churn_rate_pct": 12.83,
+        "avg_dropped_call_pct": 2.87,
+        "avg_support_contacts": 0.97
+      },
+      {
+        "satisfaction_score": 5,
+        "customers": 121836,
+        "churned": 7118,
+        "churn_rate_pct": 5.84,
+        "avg_dropped_call_pct": 2.09,
+        "avg_support_contacts": 0.58
+      }
+    ],
+    "monthly_trend": [
+      {
+        "month_num": 1,
+        "month": "January",
+        "total": 46327,
+        "churned": 7774,
+        "churn_rate_pct": 16.78
+      },
+      {
+        "month_num": 2,
+        "month": "February",
+        "total": 46517,
+        "churned": 7836,
+        "churn_rate_pct": 16.85
+      },
+      {
+        "month_num": 3,
+        "month": "March",
+        "total": 46566,
+        "churned": 7982,
+        "churn_rate_pct": 17.14
+      },
+      {
+        "month_num": 4,
+        "month": "April",
+        "total": 46470,
+        "churned": 7865,
+        "churn_rate_pct": 16.92
+      },
+      {
+        "month_num": 5,
+        "month": "May",
+        "total": 46627,
+        "churned": 7761,
+        "churn_rate_pct": 16.64
+      },
+      {
+        "month_num": 6,
+        "month": "June",
+        "total": 46343,
+        "churned": 7914,
+        "churn_rate_pct": 17.08
+      },
+      {
+        "month_num": 7,
+        "month": "July",
+        "total": 46648,
+        "churned": 7760,
+        "churn_rate_pct": 16.64
+      },
+      {
+        "month_num": 8,
+        "month": "August",
+        "total": 47104,
+        "churned": 7919,
+        "churn_rate_pct": 16.81
+      },
+      {
+        "month_num": 9,
+        "month": "September",
+        "total": 52395,
+        "churned": 8817,
+        "churn_rate_pct": 16.83
+      },
+      {
+        "month_num": 10,
+        "month": "October",
+        "total": 52435,
+        "churned": 8931,
+        "churn_rate_pct": 17.03
+      },
+      {
+        "month_num": 11,
+        "month": "November",
+        "total": 52461,
+        "churned": 8945,
+        "churn_rate_pct": 17.05
+      },
+      {
+        "month_num": 12,
+        "month": "December",
+        "total": 52683,
+        "churned": 9057,
+        "churn_rate_pct": 17.19
+      }
+    ],
+    "plan_data_usage": [
+      {
+        "plan_type": "Basic",
+        "count": 163606,
+        "mean_usage_gb": 3.78,
+        "median_usage_gb": 3.2
+      },
+      {
+        "plan_type": "Premium",
+        "count": 146590,
+        "mean_usage_gb": 37.78,
+        "median_usage_gb": 31.9
+      },
+      {
+        "plan_type": "Standard",
+        "count": 197866,
+        "mean_usage_gb": 14.21,
+        "median_usage_gb": 11.98
+      },
+      {
+        "plan_type": "Unlimited",
+        "count": 76329,
+        "mean_usage_gb": 90.02,
+        "median_usage_gb": 78.15
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "cluster": 0,
+      "size": 75095,
+      "share_pct": 20.15,
+      "tenure_months": 60.28,
+      "monthly_fee_inr": 400.15,
+      "data_usage_gb": 11.49,
+      "dropped_call_rate_pct": 5.26,
+      "support_contacts_30d": 2.07,
+      "satisfaction_score_1_to_5": 3.0,
+      "churn_rate_pct": 33.29
+    },
+    {
+      "cluster": 1,
+      "size": 87790,
+      "share_pct": 23.56,
+      "tenure_months": 60.68,
+      "monthly_fee_inr": 836.73,
+      "data_usage_gb": 37.6,
+      "dropped_call_rate_pct": 2.86,
+      "support_contacts_30d": 0.97,
+      "satisfaction_score_1_to_5": 3.98,
+      "churn_rate_pct": 14.87
+    },
+    {
+      "cluster": 2,
+      "size": 49106,
+      "share_pct": 13.18,
+      "tenure_months": 60.37,
+      "monthly_fee_inr": 1204.11,
+      "data_usage_gb": 90.19,
+      "dropped_call_rate_pct": 3.13,
+      "support_contacts_30d": 1.1,
+      "satisfaction_score_1_to_5": 3.88,
+      "churn_rate_pct": 16.7
+    },
+    {
+      "cluster": 3,
+      "size": 160611,
+      "share_pct": 43.11,
+      "tenure_months": 60.42,
+      "monthly_fee_inr": 356.81,
+      "data_usage_gb": 9.34,
+      "dropped_call_rate_pct": 2.28,
+      "support_contacts_30d": 0.69,
+      "satisfaction_score_1_to_5": 4.26,
+      "churn_rate_pct": 10.31
+    }
+  ],
+  "retention_queue": {
+    "val_eligible": 104830,
+    "val_queue_max_8pct": 8386,
+    "val_queue_pct": 8.0,
+    "val_precision": 0.52,
+    "val_recall": 0.25,
+    "val_f1": 0.34,
+    "test_eligible": 105144,
+    "test_queue_max_8pct": 8411,
+    "test_queue_pct": 8.0
+  },
+  "model_metrics": {
+    "classification_validation": [
+      {
+        "model": "Logistic Regression",
+        "threshold": 0.5,
+        "accuracy": 0.839,
+        "churn_precision": 0.612,
+        "churn_recall": 0.134,
+        "churn_f1": 0.22,
+        "confusion_matrix": [
+          [
+            85570,
+            1512
+          ],
+          [
+            15365,
+            2383
+          ]
+        ],
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      {
+        "model": "HistGradientBoostingClassifier",
+        "threshold": 0.5,
+        "accuracy": 0.84,
+        "churn_precision": 0.621,
+        "churn_recall": 0.14,
+        "churn_f1": 0.229,
+        "confusion_matrix": [
+          [
+            85561,
+            1521
+          ],
+          [
+            15261,
+            2487
+          ]
+        ],
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      {
+        "model": "HistGradientBoostingClassifier (Threshold 0.30)",
+        "threshold": 0.3,
+        "accuracy": 0.82,
+        "churn_precision": 0.45,
+        "churn_recall": 0.37,
+        "churn_f1": 0.41,
+        "confusion_matrix": [
+          [
+            78907,
+            8175
+          ],
+          [
+            11162,
+            6586
+          ]
+        ],
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      {
+        "model": "Keras MLP (Hack.ipynb Cell 387/395)",
+        "threshold": 0.5,
+        "accuracy": 0.838,
+        "churn_precision": 0.685,
+        "churn_recall": 0.083,
+        "churn_f1": 0.147,
+        "confusion_matrix": [
+          [
+            86409,
+            673
+          ],
+          [
+            16283,
+            1465
+          ]
+        ],
+        "roc_auc": null,
+        "pr_auc": null
+      }
+    ],
+    "classification_test": [
+      {
+        "model": "HistGradientBoostingClassifier (Final Test)",
+        "threshold": 0.5,
+        "accuracy": 0.84,
+        "churn_precision": 0.61,
+        "churn_recall": 0.13,
+        "churn_f1": 0.22,
+        "confusion_matrix": [
+          [
+            85594,
+            1548
+          ],
+          [
+            15585,
+            2417
+          ]
+        ],
+        "roc_auc": null,
+        "pr_auc": null
+      }
+    ],
+    "regression": {
+      "validation": {
+        "rows": 104706,
+        "mae": 4.2909,
+        "rmse": 8.0427,
+        "r2": 0.9517,
+        "median_baseline": null
+      },
+      "test": {
+        "rows": 104897,
+        "mae": 4.2966,
+        "rmse": 8.0134,
+        "r2": 0.9529,
+        "median_baseline": null
+      }
+    }
+  }
+}

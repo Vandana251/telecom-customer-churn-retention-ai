@@ -1,0 +1,17 @@
+# Manthan Hackathon 2.0 - UC05: Telecom Customer Plan Fit and Retention
+# Python dependencies verified against Hack.ipynb imports and execution environment.
+# Tested environment versions:
+#   pandas==3.0.6, numpy==2.5.3, matplotlib==3.10.8, seaborn==0.13.2,
+#   scipy==1.16.2, scikit-learn==1.5.2, tensorflow==2.21.0,
+#   jupyter==1.1.1, notebook==7.6.1, ipykernel==7.3.0
+
+pandas>=2.2.0,<4.0.0
+numpy>=1.26.0,<3.0.0
+matplotlib>=3.8.0,<4.0.0
+seaborn>=0.13.0,<1.0.0
+scipy>=1.11.0,<2.0.0
+scikit-learn>=1.5.0,<2.0.0
+tensorflow>=2.16.0,<3.0.0
+jupyter>=1.0.0,<2.0.0
+notebook>=7.0.0,<8.0.0
+ipykernel>=6.29.0,<8.0.0

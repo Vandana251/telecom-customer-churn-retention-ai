@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large raw dataset (>100 MB GitHub limit; keep locally)
+UC05_Telecom_Plan_Fit_Unclean_600k.jsonl
+

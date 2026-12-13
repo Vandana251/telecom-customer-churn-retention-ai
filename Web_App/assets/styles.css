@@ -1,0 +1,126 @@
+/* NovaLink Mobile - Telecom AI Retention Dashboard Styles */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    max-width: 1280px;
+}
+
+/* Header banner */
+.saas-header {
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A5F 100%);
+    color: #FFFFFF;
+    padding: 1.5rem 1.75rem;
+    border-radius: 12px;
+    margin-bottom: 1.25rem;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.saas-header .badge {
+    display: inline-block;
+    background: rgba(42, 140, 130, 0.25);
+    color: #5EEAD4;
+    border: 1px solid rgba(94, 234, 212, 0.35);
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    margin-bottom: 0.5rem;
+}
+
+.saas-header h1 {
+    margin: 0.15rem 0 0.35rem 0;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.saas-header p {
+    margin: 0;
+    color: #CBD5E1;
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+/* KPI cards */
+.kpi-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    height: 100%;
+}
+
+.kpi-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #64748B;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.35rem;
+}
+
+.kpi-value {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #0F172A;
+    line-height: 1.2;
+}
+
+.kpi-sub {
+    font-size: 0.8rem;
+    color: #475569;
+    margin-top: 0.3rem;
+}
+
+/* Info / Disclaimer boxes */
+.scope-note {
+    background: #F8FAFC;
+    border-left: 4px solid #2A8C82;
+    padding: 0.85rem 1rem;
+    border-radius: 0 8px 8px 0;
+    color: #334155;
+    font-size: 0.9rem;
+    margin: 0.75rem 0 1rem 0;
+}
+
+.warning-note {
+    background: #FFFBEB;
+    border-left: 4px solid #D97706;
+    padding: 0.85rem 1rem;
+    border-radius: 0 8px 8px 0;
+    color: #78350F;
+    font-size: 0.9rem;
+    margin: 0.75rem 0 1rem 0;
+}
+
+/* Risk badges */
+.risk-pill {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.risk-high { background: #FEE2E2; color: #991B1B; border: 1px solid #FCA5A5; }
+.risk-med  { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
+.risk-low  { background: #DCFCE7; color: #166534; border: 1px solid #86EFAC; }
+
+/* Section titles */
+.section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #0F172A;
+    margin: 1rem 0 0.5rem 0;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid #E2E8F0;
+}
